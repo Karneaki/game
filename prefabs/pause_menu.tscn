@@ -1,0 +1,47 @@
+[gd_scene load_steps=5 format=3 uid="uid://dtywsplqherfo"]
+
+[ext_resource type="Theme" uid="uid://cskmexoine2e2" path="res://pause_menu.tres" id="1_hf53u"]
+[ext_resource type="Script" uid="uid://dhjcfyd7fmes0" path="res://scripts/pause_menu.gd" id="1_iyb4f"]
+
+[sub_resource type="InputEventAction" id="InputEventAction_iyb4f"]
+action = &"ui_cancel"
+
+[sub_resource type="Shortcut" id="Shortcut_ntkjb"]
+events = [SubResource("InputEventAction_iyb4f")]
+
+[node name="pause_menu" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_iyb4f")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.192157)
+
+[node name="menu_holder" type="VBoxContainer" parent="."]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -33.0
+offset_bottom = 33.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="pause_btn" type="Button" parent="menu_holder"]
+layout_mode = 2
+theme = ExtResource("1_hf53u")
+theme_type_variation = &"FlatButton"
+shortcut = SubResource("Shortcut_ntkjb")
+text = "Resume"
+
+[node name="quit_game_btn" type="Button" parent="menu_holder"]
+layout_mode = 2
+theme = ExtResource("1_hf53u")
+text = "Quit Game"
+
+[connection signal="pressed" from="menu_holder/pause_btn" to="." method="_on_pause_btn_pressed"]
+[connection signal="pressed" from="menu_holder/quit_game_btn" to="." method="_on_quit_game_btn_pressed"]

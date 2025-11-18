@@ -1,0 +1,23 @@
+[gd_resource type="Theme" load_steps=6 format=3 uid="uid://cskmexoine2e2"]
+
+[ext_resource type="FontFile" uid="uid://ss6krjaooxe5" path="res://assets/fonts/RevMiniPixel.ttf" id="1_dqyc3"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iyb4f"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ntkjb"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_atv5q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_cpmee"]
+
+[resource]
+Button/colors/font_color = Color(0.875, 0.875, 0.875, 1)
+Button/colors/font_focus_color = Color(1, 1, 0, 1)
+Button/colors/font_hover_color = Color(0.658824, 0.176471, 0, 1)
+Button/colors/font_pressed_color = Color(1, 0.176471, 0, 0.607843)
+Button/font_sizes/font_size = 20
+Button/fonts/font = ExtResource("1_dqyc3")
+Button/styles/focus = SubResource("StyleBoxEmpty_iyb4f")
+Button/styles/hover = SubResource("StyleBoxEmpty_ntkjb")
+Button/styles/normal = SubResource("StyleBoxEmpty_atv5q")
+Button/styles/pressed = SubResource("StyleBoxEmpty_cpmee")
